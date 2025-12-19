@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ATM Simulation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>ATM Machine</h2>
+
+<div class="atm">
+    <input type="password" placeholder="Enter PIN" id="pin">
+    <button onclick="login()">Login</button>
+
+    <div id="menu" style="display:none;">
+        <p>Balance: ₹<span id="balance">100000</span></p>
+
+        <input type="number" id="amount" placeholder="Enter Amount">
+        <br>
+        <button onclick="withdraw()">Withdraw</button>
+        <button onclick="deposit()">Deposit</button>
+        <button onclick="payment()">Payment</button>
+    </div>
+
+    <p id="msg"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
